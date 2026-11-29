@@ -47,6 +47,25 @@ export const playlistDATA = [
     // podcasts
 
     {
+        title: "The Drawbridge Podcast Episode 3 - Perspective vs Perception: Why we see the world differently",
+        links: {
+            youtube: "https://www.youtube.com/watch?v=PwOZnmEc9GI",
+            embed: "https://www.youtube.com/embed/PwOZnmEc9GI",
+            spotify: "https://open.spotify.com/episode/4kDPhTqCsO9LSeLNOFuDaP",
+            apple: "https://podcasts.apple.com/ca/podcast/perception-vs-perspective-why-we-see-the-world-differently/id6829779469?i=1000804369791",
+            podcast:
+                "https://thedrawbridgepodcast.podbean.com/e/perspective-vs-perception-why-we-see-the-world-differently/",
+
+            download:
+                "https://s411.podbean.com/pb/12e8dc8ba2a07c0747aec5ee71659f29/6b0b10b7/data1/fs3/22990274/uploads/The_Drawbridge_Podcast_Episode_3.mp3?pbss=a0d83409-4440-5182-9ee3-bd7f2e5f73ba",
+        },
+        images: [],
+        collab: [],
+        album: {},
+        type: "podcasts",
+        year: "2026",
+    },
+    {
         title: "The Drawbridge Podcast Episode 2 - Incognito Mode",
         links: {
             youtube: "https://youtu.be/4PgpTO8XSvc",

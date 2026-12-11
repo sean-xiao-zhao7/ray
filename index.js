@@ -31,6 +31,7 @@ class App {
         shortDescription.textContent = this.artist.shortDescription;
         document.title = this.artist.fullName();
 
+        // Add top header main social links
         document.querySelector(".fa-instagram").href =
             this.artist.social.instagram;
         document.querySelector(".fa-youtube").href = this.artist.social.youtube;
@@ -42,7 +43,7 @@ class App {
             this.artist.social.whatsapp;
         document.querySelector(".fa-podcast").href = this.artist.social.podcast;
 
-        // bind singles/albums buttons
+        // bind main menu buttons
         const singlesButton = document.querySelector("button#singles");
         const albumsButton = document.querySelector("button#albums");
         const freestylesButton = document.querySelector("button#freestyles");
@@ -54,9 +55,7 @@ class App {
             podcastsButton.classList.remove("button-clicked");
             albumsButton.classList.add("button-clicked");
             this.playlist.switch("albums");
-            if (sidebar.style.display !== "block") {
-                sidebar.style.display = "block";
-            }
+            document.body.classList.remove("no-sidebar");
         });
         freestylesButton.addEventListener("click", () => {
             singlesButton.classList.remove("button-clicked");
@@ -64,9 +63,7 @@ class App {
             podcastsButton.classList.remove("button-clicked");
             freestylesButton.classList.add("button-clicked");
             this.playlist.switch("freestyles");
-            if (sidebar.style.display !== "block") {
-                sidebar.style.display = "block";
-            }
+            document.body.classList.remove("no-sidebar");
         });
         singlesButton.addEventListener("click", () => {
             albumsButton.classList.remove("button-clicked");
@@ -74,25 +71,26 @@ class App {
             podcastsButton.classList.remove("button-clicked");
             singlesButton.classList.add("button-clicked");
             this.playlist.switch("singles");
-            if (sidebar.style.display !== "block") {
-                sidebar.style.display = "block";
-            }
+            document.body.classList.remove("no-sidebar");
         });
+
         podcastsButton.addEventListener("click", () => {
             singlesButton.classList.remove("button-clicked");
             albumsButton.classList.remove("button-clicked");
             freestylesButton.classList.remove("button-clicked");
             podcastsButton.classList.add("button-clicked");
             this.playlist.switch("podcasts");
-            if (sidebar.style.display !== "block") {
-                sidebar.style.display = "block";
-            }
+            document.body.classList.remove("no-sidebar");
         });
 
         // new: switch to Linktree style mode if pathname ends with #thedrawbridge
-        alert(window.location.hash);
         if (window.location.hash === "#thedrawbridge") {
+            // copy podcast HTML content from hidden div to main content area.
+            const podcastPage = new Page("#podcast-container");
+            podcastPage.render();
 
+            // add no-sidebar class to body to hide sidebar only for podcast links view
+            document.body.classList.add("no-sidebar");
         } else {
 
             // set first displayed item manually if needed

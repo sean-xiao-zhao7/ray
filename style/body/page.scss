@@ -2,7 +2,8 @@
 @import "../common/fonts.scss";
 
 #intro-container,
-#credits-container {
+#credits-container,
+#podcast-container {
     display: none;
 }
 
@@ -13,7 +14,8 @@
 }
 
 #intro,
-#credits {
+#credits,
+#podcast {
     ul {
         list-style-position: inside;
     }

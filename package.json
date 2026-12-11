@@ -17,5 +17,8 @@
     "bugs": {
         "url": "https://github.com/sean-xiao-zhao7/ray/issues"
     },
-    "homepage": "https://github.com/sean-xiao-zhao7/ray#readme"
+    "homepage": "https://github.com/sean-xiao-zhao7/ray#readme",
+    "dependencies": {
+        "live-server": "^1.2.2"
+    }
 }

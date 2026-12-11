@@ -40,6 +40,7 @@ class App {
             this.artist.social.soundcloud;
         document.querySelector(".fa-whatsapp").href =
             this.artist.social.whatsapp;
+        document.querySelector(".fa-podcast").href = this.artist.social.podcast;
 
         // bind singles/albums buttons
         const singlesButton = document.querySelector("button#singles");
@@ -97,16 +98,15 @@ class App {
 
         // show landing page song/item only on mobile
         var w = window.innerWidth;
-        if (w > 1000 && !highlight) {
+        if (w > 1000) { //&& !highlight) {
             albumsButton.click();
         }
 
         // update footer
         const footer = document.querySelector("footer");
         const footerP = document.createElement("p");
-        footerP.textContent = `© ${new Date().getFullYear()} ${ray.firstname} ${
-            ray.lastname
-        }. All rights reserved.`;
+        footerP.textContent = `© ${new Date().getFullYear()} ${ray.firstname} ${ray.lastname
+            }. All rights reserved.`;
         footer.appendChild(footerP);
 
         footer.querySelector(".fa-instagram").href =

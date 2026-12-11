@@ -89,17 +89,24 @@ class App {
             }
         });
 
-        // set first displayed item manually if needed
-        // const highlight = "Quarter Past Four";
-        // this.playlist.render(highlight);
+        // new: switch to Linktree style mode if pathname ends with #thedrawbridge
+        alert(window.location.hash);
+        if (window.location.hash === "#thedrawbridge") {
 
-        // show singles sidebar, then put the first single song in contents area
-        albumsButton.click();
+        } else {
 
-        // show landing page song/item only on mobile
-        var w = window.innerWidth;
-        if (w > 1000) { //&& !highlight) {
+            // set first displayed item manually if needed
+            // const highlight = "Quarter Past Four";
+            // this.playlist.render(highlight);
+
+            // show singles sidebar, then put the first single song in contents area
             albumsButton.click();
+
+            // show landing page song/item only on mobile
+            var w = window.innerWidth;
+            if (w > 1000) { //&& !highlight) {
+                albumsButton.click();
+            }
         }
 
         // update footer

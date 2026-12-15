@@ -36,7 +36,15 @@ class App {
             document.querySelector("footer").remove();
             document.querySelector("#header-image").remove();
             document.querySelector("#menu").remove();
+            document.querySelector("#sidebar").remove();
         } else {
+            // display all sections on index.html
+            document.querySelector("header").style.display = "flex";
+            document.querySelector("footer").style.display = "grid";
+            document.querySelector("#header-image").style.display = "block";
+            document.querySelector("#menu").style.display = "grid";
+            document.querySelector("#sidebar").style.display = "block";
+
             // make header contents
             const name = document.querySelector("header #name h1");
             const shortDescription =

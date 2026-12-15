@@ -18,7 +18,7 @@ body {
     }
 
     &.no-sidebar {
-        grid-template-columns: [sidebar-start] 0 [sidebar-end display-start] 100% [display-end];
+        grid-template-columns: auto;
         grid-template-rows: auto;
     }
 }

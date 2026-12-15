@@ -17,8 +17,10 @@ footer {
     @media only screen and (max-width: $bp-large) {
         min-height: auto;
         padding: 5rem;
-        display: flex;
-        flex-direction: column;
+        display: grid;
+        justify-items: center;
+        gap: 0;
+        grid-template-columns: 1fr;
     }
 
     img {

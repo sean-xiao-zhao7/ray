@@ -48,7 +48,7 @@ export const playlistDATA = [
     // podcasts
 
     {
-        title: "The Drawbridge Podcast Episode 4 - Perspective vs Perception: Why we see the world differently",
+        title: "The Drawbridge Podcast Episode 4 - Beyond Borders: Discovering a New Perspective",
         links: {
             youtube: "https://www.youtube.com/watch?v=_PpyhW9RY0c",
             embed: "https://www.youtube.com/embed/_PpyhW9RY0c",

@@ -627,6 +627,9 @@ footer #social a.fa-podcast {
   margin-bottom: 0;
 }
 #display .linktree-container ul.linktree-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
   list-style: none;
 }
 #display .linktree-container ul.linktree-list li.linktree-list-item {

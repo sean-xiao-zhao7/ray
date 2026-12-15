@@ -2,14 +2,22 @@
 @import "../../common/fonts.scss";
 @import "../../common/spacing-variables.scss";
 
+#display:has(> .linktree-container) {
+    padding: 0;
+}
+
 #display .linktree-container {
+    padding: 3rem;
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 3rem;
     font-size: 2.2rem;
+    background-color: $dark-transparent1;
+    background-image: url('../../../assets/images/linktree_podcast_background.png');
+    background-attachment: fixed;
 
-    &>h1 {
+    bac &>h1 {
         margin-bottom: 0;
     }
 

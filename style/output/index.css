@@ -624,14 +624,22 @@ footer #social a.fa-podcast {
   padding: 2rem;
 }
 
+#display:has(> .linktree-container) {
+  padding: 0;
+}
+
 #display .linktree-container {
+  padding: 3rem;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 3rem;
   font-size: 2.2rem;
+  background-color: rgba(47, 47, 47, 0.935);
+  background-image: url("../../../assets/images/linktree_podcast_background.png");
+  background-attachment: fixed;
 }
-#display .linktree-container > h1 {
+bac #display .linktree-container > h1 {
   margin-bottom: 0;
 }
 #display .linktree-container p.linktree-intro-text {

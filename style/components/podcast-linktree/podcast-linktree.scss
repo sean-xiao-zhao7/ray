@@ -7,17 +7,24 @@
 }
 
 #display .linktree-container {
-    padding: 3rem;
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 3rem;
+
+    padding: 3rem;
     font-size: 2.2rem;
+
+    // background is podcast image
     background-color: $dark-transparent1;
     background-image: url('../../../assets/images/linktree_podcast_background.png');
     background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 77% top;
+    background-blend-mode: overlay;
 
-    bac &>h1 {
+    &>h1 {
         margin-bottom: 0;
     }
 

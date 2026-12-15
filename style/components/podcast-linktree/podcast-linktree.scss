@@ -1,12 +1,16 @@
 @import "../../common/colors.scss";
 @import "../../common/fonts.scss";
 
-.linktree-container {
+#display .linktree-container {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 2rem;
     font-size: 2.2rem;
+
+    &>h1 {
+        margin-bottom: 0;
+    }
 
     ul.linktree-list {
         list-style: none;

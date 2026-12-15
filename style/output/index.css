@@ -616,28 +616,31 @@ footer #social a.fa-podcast {
   padding: 2rem;
 }
 
-.linktree-container {
+#display .linktree-container {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 2rem;
   font-size: 2.2rem;
 }
-.linktree-container ul.linktree-list {
+#display .linktree-container > h1 {
+  margin-bottom: 0;
+}
+#display .linktree-container ul.linktree-list {
   list-style: none;
 }
-.linktree-container ul.linktree-list li.linktree-list-item {
+#display .linktree-container ul.linktree-list li.linktree-list-item {
   padding: 0;
   background-color: rgba(47, 47, 47, 0.935);
 }
-.linktree-container ul.linktree-list li.linktree-list-item a {
+#display .linktree-container ul.linktree-list li.linktree-list-item a {
   padding: 2rem;
   display: block;
   text-align: center;
 }
-.linktree-container ul.linktree-list li.linktree-list-item a, .linktree-container ul.linktree-list li.linktree-list-item a:visited, .linktree-container ul.linktree-list li.linktree-list-item a:active {
+#display .linktree-container ul.linktree-list li.linktree-list-item a, #display .linktree-container ul.linktree-list li.linktree-list-item a:visited, #display .linktree-container ul.linktree-list li.linktree-list-item a:active {
   color: white;
 }
-.linktree-container ul.linktree-list li.linktree-list-item p {
+#display .linktree-container ul.linktree-list li.linktree-list-item p {
   margin-bottom: 3rem;
 }

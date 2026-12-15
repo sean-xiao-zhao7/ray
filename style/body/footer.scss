@@ -80,8 +80,10 @@ footer {
         @media only screen and (max-width: $bp-large) {
             display: flex;
             flex-direction: row;
-            margin-bottom: 3rem;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
             justify-content: center;
+            gap: 2rem;
         }
 
         a {

@@ -85,6 +85,7 @@ header {
     padding: 3rem;
     padding-top: 25vw;
     justify-content: center;
+    gap: 1rem;
   }
 }
 @media only screen and (max-width: 22em) {
@@ -101,6 +102,7 @@ header h1 {
   header h1 {
     font-size: 3.5rem;
     text-align: center;
+    margin: 1rem 0;
   }
 }
 @media only screen and (max-width: 22em) {
@@ -138,7 +140,6 @@ header #header-links {
   display: grid;
   grid-template-rows: 70% 30%;
   align-items: center;
-  grid-row-gap: 0.5rem;
 }
 header #header-text-links {
   justify-self: center;
@@ -155,6 +156,8 @@ header #header-text-links a:hover {
 }
 header #social {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
 }
 header #social a {
   display: flex;
@@ -527,8 +530,10 @@ footer #social {
   footer #social {
     display: flex;
     flex-direction: row;
-    margin-bottom: 3rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
     justify-content: center;
+    gap: 2rem;
   }
 }
 footer #social a {

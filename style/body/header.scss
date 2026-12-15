@@ -34,8 +34,7 @@ header {
         padding: 3rem;
         padding-top: 25vw;
         justify-content: center;
-        // background: url('../../assets/images/stylus2.jpg') top left/auto 100% no-repeat;
-        // linear-gradient(to right, rgba(255, 255, 255, 0.8), whitesmoke),
+        gap: 1rem;
     }
 
     @media only screen and (max-width: $bp-small) {
@@ -50,6 +49,7 @@ header {
         @media only screen and (max-width: $bp-large) {
             font-size: 3.5rem;
             text-align: center;
+            margin: 1rem 0;
         }
 
         @media only screen and (max-width: $bp-small) {
@@ -87,7 +87,6 @@ header {
         display: grid;
         grid-template-rows: 70% 30%;
         align-items: center;
-        grid-row-gap: 0.5rem;
     }
 
     #header-text-links {
@@ -108,6 +107,8 @@ header {
 
     #social {
         display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
 
         a {
             display: flex;

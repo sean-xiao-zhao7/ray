@@ -48,6 +48,25 @@ export const playlistDATA = [
     // podcasts
 
     {
+        title: "The Drawbridge Podcast Episode 4 - Perspective vs Perception: Why we see the world differently",
+        links: {
+            youtube: "https://www.youtube.com/watch?v=_PpyhW9RY0c",
+            embed: "https://www.youtube.com/embed/_PpyhW9RY0c",
+            spotify: "https://open.spotify.com/episode/3oRMDRt5yTzif1qIEQS1MQ",
+            apple: "https://podcasts.apple.com/ca/podcast/beyond-borders-discovering-a-new-perspective/id6829779469?i=1000806949333",
+            podcast:
+                "https://thedrawbridgepodcast.podbean.com/e/beyond-borders-discovering-a-new-perspective",
+
+            download:
+                "https://mcdn.podbean.com/mf/web/9u9bv1bg3kie737b/The_Drawbridge_Podcast_Episode_4_podbean_video_share.mp4",
+        },
+        images: [],
+        collab: [],
+        album: {},
+        type: "podcasts",
+        year: "2026",
+    },
+    {
         title: "The Drawbridge Podcast Episode 3 - Perspective vs Perception: Why we see the world differently",
         links: {
             youtube: "https://www.youtube.com/watch?v=PwOZnmEc9GI",

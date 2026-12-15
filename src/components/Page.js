@@ -7,11 +7,15 @@ class Page {
         this.#page = contentSelector;
     }
 
-    render() {
+    render(scrollSmooth) {
         const display = document.querySelector("#display");
         const source = document.querySelector(this.#page);
         display.innerHTML = source.innerHTML;
-        display.scrollIntoView({ behavior: "smooth", block: "start" });
+        if (!scrollSmooth) {
+            display.scrollIntoView({ behavior: "instant", block: "start" });
+        } else {
+            display.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
         resetSidebarColors();
     }
 }

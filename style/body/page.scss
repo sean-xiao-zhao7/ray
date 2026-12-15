@@ -14,8 +14,7 @@
 }
 
 #intro,
-#credits,
-#podcast {
+#credits {
     ul {
         list-style-position: inside;
     }
@@ -24,17 +23,13 @@
         font-size: 2.2rem;
         font-family: $manrope;
         background-color: $dark-transparent1;
-        padding: 2rem;
+        margin-bottom: 1rem;
     }
 
     p {
         font-size: 2.2rem;
         font-family: $manrope;
         margin-bottom: 3rem;
-    }
-
-    li {
-        margin-bottom: 1rem;
     }
 
     a,

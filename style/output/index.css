@@ -10,6 +10,7 @@ html {
   box-sizing: border-box;
   font-size: 62.5%;
   background-color: black;
+  font-family: "Manrope", sans-serif;
 }
 html a {
   text-decoration: none;
@@ -449,15 +450,6 @@ header #social a.fa-podcast {
   cursor: pointer;
   transform: translateY(-5px);
 }
-#display .linktree {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 2rem;
-}
-#display .linktree ul {
-  list-style: none;
-}
 
 footer {
   min-height: 30vh;
@@ -594,43 +586,58 @@ footer #social a.fa-podcast {
 }
 
 #intro ul,
-#credits ul,
-#podcast ul {
+#credits ul {
   list-style-position: inside;
 }
 #intro li,
-#credits li,
-#podcast li {
+#credits li {
   font-size: 2.2rem;
   font-family: "Manrope", sans-serif;
   background-color: rgba(47, 47, 47, 0.935);
-  padding: 2rem;
+  margin-bottom: 1rem;
 }
 #intro p,
-#credits p,
-#podcast p {
+#credits p {
   font-size: 2.2rem;
   font-family: "Manrope", sans-serif;
   margin-bottom: 3rem;
-}
-#intro li,
-#credits li,
-#podcast li {
-  margin-bottom: 1rem;
 }
 #intro a,
 #intro a:visited,
 #intro a:active,
 #credits a,
 #credits a:visited,
-#credits a:active,
-#podcast a,
-#podcast a:visited,
-#podcast a:active {
+#credits a:active {
   color: rgb(89, 161, 255);
 }
 
 #credits p {
   background-color: rgba(47, 47, 47, 0.935);
   padding: 2rem;
+}
+
+.linktree-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  font-size: 2.2rem;
+}
+.linktree-container ul.linktree-list {
+  list-style: none;
+}
+.linktree-container ul.linktree-list li.linktree-list-item {
+  padding: 0;
+  background-color: rgba(47, 47, 47, 0.935);
+}
+.linktree-container ul.linktree-list li.linktree-list-item a {
+  padding: 2rem;
+  display: block;
+  text-align: center;
+}
+.linktree-container ul.linktree-list li.linktree-list-item a, .linktree-container ul.linktree-list li.linktree-list-item a:visited, .linktree-container ul.linktree-list li.linktree-list-item a:active {
+  color: white;
+}
+.linktree-container ul.linktree-list li.linktree-list-item p {
+  margin-bottom: 3rem;
 }
